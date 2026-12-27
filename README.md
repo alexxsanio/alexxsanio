@@ -1,6 +1,7 @@
 ## Hi! Alex here.
 
-- 📜 [Portfolio](https://alexxsanio.github.io/portfolio/)   | [🖋️ Writings](https://alexalternative710.substack.com)
+- 📜 [Portfolio](https://alexxsanio.github.io/portfolio/)
+- [🖋️ Writings](https://alexalternative710.substack.com)
 - I've been programming since 2016
 
 My hobbies: games (chess), the arts, memes, movie
