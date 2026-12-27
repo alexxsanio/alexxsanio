@@ -1,9 +1,12 @@
 ## Hi! Alex here.
 
 - 📜 [Portfolio](https://alexxsanio.github.io/portfolio/)   | [🖋️ Writings](https://alexalternative710.substack.com)
-- I've been programming since 2016 and I first started programming from taking a university class on introduction to computer science. I've worked as a software engineer for a year, and I've been studying Applied Mathematics at University of Colorado Boulder.
+- I've been programming since 2016
 
 My hobbies: games (chess), the arts, memes, movie
+
+<img width="458" height="304" alt="Screenshot 2026-12-27 at 4 37 38 AM" src="https://github.com/user-attachments/assets/6db81fef-5a3d-4130-9276-350feabf6b7c" />
+
 <!--
 **alexxsanio/alexxsanio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
