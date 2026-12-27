@@ -1,6 +1,6 @@
 ## Hi! Alex here.
 
-- 📜 [Portfolio](https://alexxsanio.github.io/portfolio/)   | [🖋️ Writings]([https://substack.com/@anamaglob](https://alexalternative710.substack.com))
+- 📜 [Portfolio](https://alexxsanio.github.io/portfolio/)   | [🖋️ Writings](https://alexalternative710.substack.com)
 - I've been programming since 2016 and I first started programming from taking a university class on introduction to computer science. I've worked as a software engineer for a year, and I've been studying Applied Mathematics at University of Colorado Boulder. 
 <!--
 **alexxsanio/alexxsanio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
